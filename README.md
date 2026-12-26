@@ -1,5 +1,9 @@
 # Typing Dots, Then Nothing: The One-Liner Contest
 
+[![make.fun](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3.svg)](https://make.fun/bounty/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
+[![rank](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3/miamiacat/typing-dots-one-liner/rank.svg)](https://make.fun/bounty/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
+[![reward](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3/miamiacat/typing-dots-one-liner/reward.svg)](https://make.fun/bounty/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
+
 A deterministic Python 3.13 (standard library only, no network) entry for the make.fun bounty **"Typing Dots, Then Nothing: The One-Liner Contest"**.
 
 ## The Line
